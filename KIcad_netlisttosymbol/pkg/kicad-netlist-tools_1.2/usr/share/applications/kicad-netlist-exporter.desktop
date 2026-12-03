@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=KiCad Netlist Exporter
+Comment=Export netlist CSV from BoardView or KiCad PCB files
+Exec=kicad-netlist-exporter
+Icon=kicad-netlist-exporter
+Type=Application
+Categories=Utility;Development;
+Terminal=false

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=KiCad Symbol Converter
+Comment=Convert netlist CSV to KiCad symbol library (.kicad_sym)
+Exec=kicad-symbol-converter
+Icon=kicad-symbol-converter
+Type=Application
+Categories=Utility;Development;
+Terminal=false

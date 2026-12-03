@@ -1,0 +1,18 @@
+Package: kicad-netlist-tools
+Version: 1.2
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3, python3-tk
+Maintainer: User <user@example.com>
+Description: KiCad Netlist Tools - BoardView Exporter and Symbol Converter
+ Part 1: BoardView / KiCad PCB Netlist Exporter
+  Reads a GenCAD/CAMCAD BoardView (.CAD/.txt) or KiCad PCB (.kicad_pcb) file,
+  parses pin/pad positions and net assignments, joins by (refdes, pin), and
+  exports a netlist CSV (refdes, pin, net, x, y, layer, rotation). Tkinter GUI
+  with dropdown component selector (complex->simple), simple/complex view.
+ Part 2: Netlist to KiCad Symbol Converter
+  Imports a netlist CSV, parses PART separator rows to split pins into
+  multi-part symbol units, auto-groups pins by net prefix (DQA, DQB, ...),
+  and exports a KiCad .kicad_sym library file with dynamic symbol body
+  sizing, pins on the right edge rotated 180 degrees.
